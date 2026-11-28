@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Syed Mohammad Hasan | Radiologist in training who builds and validates imaging AI</title>
-<meta name="description" content="Syed Mohammad Hasan, MBBS. Radiologist in training at Aga Khan University Hospital who builds and validates imaging AI: validation studies, imaging data quality, model prototyping and clinical requirements. Available for remote, part-time projects.">
+<meta name="description" content="Syed Mohammad Hasan, MBBS. Radiologist in training at Aga Khan University Hospital who builds and validates imaging AI: model training, validation studies, imaging data quality and clinical requirements. Available for remote, part-time projects.">
 <meta name="author" content="Syed Mohammad Hasan">
 <meta name="theme-color" content="#F2F1EE">
 <script>
@@ -814,12 +814,12 @@ dialog.study::backdrop{background:rgba(7,11,15,.62)}
       </div>
       <div class="card paper prose live">
         <p>I am a third-year diagnostic radiology resident at Aga Khan University Hospital in Karachi. My days are spent reporting CT, MRI, ultrasound, fluoroscopy and nuclear medicine, including emergency on-call work.</p>
-        <p>Alongside residency I build and validate clinical AI for imaging. I set quality thresholds for training data, design validation studies, write documentation to regulatory standards and write the Python that runs the analysis. My current study takes a deep learning haemorrhage detector from a public benchmark to an urgency-ranked worklist on our own head CTs.</p>
+        <p>Alongside residency I train and validate clinical AI for imaging: segmentation and classification models for CT and MRI with nnU-Net, MONAI and PyTorch. I set quality thresholds for training data, design validation studies and write documentation to regulatory standards. I am setting up a GPU workstation for training and validating imaging models. My current study takes a deep learning haemorrhage detector from a public benchmark to an urgency-ranked worklist on our own head CTs.</p>
         <p>Quality improvement came first. A thyroid ultrasound audit I led raised TI-RADS reporting compliance from 30% to 96%. In 2026 the resident body elected me as its representative, and from January 2027 I serve as Chief Resident.</p>
       </div>
       <div class="pillars">
         <div class="card pillar pc-1 live"><span class="n">01</span><h3>Clinical</h3><p>Third-year diagnostic radiology resident (FCPS) at AKUH, Chief Resident from January 2027. GMC and PMDC registered.</p></div>
-        <div class="card pillar pc-2 live"><span class="n">02</span><h3>AI</h3><p>Builds and validates imaging models in Python, designs validation studies, sets quality thresholds for training data and writes regulatory-grade documentation.</p></div>
+        <div class="card pillar pc-2 live"><span class="n">02</span><h3>AI</h3><p>Trains segmentation and classification models for CT and MRI (nnU-Net, MONAI, PyTorch), designs validation studies, sets quality thresholds for training data and writes regulatory-grade documentation.</p></div>
         <div class="card pillar pc-3 live"><span class="n">03</span><h3>Evidence</h3><p>Closed-loop quality improvement (TI-RADS compliance 30% → 96%), five publications, an ASNR 2027 abstract, elected resident representative.</p></div>
       </div>
     </div>
@@ -872,10 +872,9 @@ dialog.study::backdrop{background:rgba(7,11,15,.62)}
       </article>
 
       <article class="card proj w-ment live">
-        <span class="status">2024 · health technology</span>
+        <span class="status">2024 · proposal · First Prize</span>
         <h3>Mentisync</h3>
-        <p>An AI-enabled mentorship platform that connects radiology residents with local and international mentors. First Prize, AKU Postgraduate Medical Education Annual Conference 2024 ("Use of AI in PGME").</p>
-        <div class="meta"><span>React</span><span>JavaScript</span></div>
+        <p>A proposal for AI-assisted mentor matching in radiology residency, pairing residents with local and international mentors. It won First Prize at the AKU Postgraduate Medical Education Annual Conference 2024 ("Use of AI in PGME") as a concept.</p>
         <button type="button" class="study-btn" data-study="ment" aria-haspopup="dialog">Read the study<span class="sr"> about Mentisync</span></button>
         <figure class="fig plate"><div class="frame art"><svg class="proj-art" viewBox="0 0 220 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><g stroke-dasharray="3 3" opacity=".8"><path d="M40 28L110 50M40 50L110 50M40 72L110 50M110 50L180 30M110 50L180 72"/></g><g class="fl"><circle cx="40" cy="28" r="7"/><circle cx="40" cy="50" r="7"/><circle cx="40" cy="72" r="7"/></g><circle class="ac" cx="110" cy="50" r="10"/><g class="fl"><circle cx="180" cy="30" r="9"/><circle cx="180" cy="72" r="9"/></g><text x="40" y="94" font-size="9" fill="currentColor" stroke="none" text-anchor="middle" font-family="monospace">residents</text><text x="180" y="96" font-size="9" fill="currentColor" stroke="none" text-anchor="middle" font-family="monospace">mentors</text></svg></div></figure>
       </article>
@@ -1028,10 +1027,10 @@ dialog.study::backdrop{background:rgba(7,11,15,.62)}
         <li>Annotation protocols and label review</li>
         <li>Adjudication of disagreements</li>
         <li>DICOM and NIfTI cleanup, de-identification<small>Quality thresholds for training data</small></li></ul></div>
-      <div class="card cred c-3 live"><h3>Model prototyping</h3><ul>
-        <li>Segmentation, detection and classification prototypes</li>
+      <div class="card cred c-3 live"><h3>Model training</h3><ul>
+        <li>Segmentation and classification models for CT and MRI</li>
         <li>Reproducing published models on public benchmarks</li>
-        <li>Python, PyTorch, nnU-Net, MONAI, DICOM<small>Public or client de-identified data</small></li></ul></div>
+        <li>nnU-Net, MONAI, PyTorch, DICOM pipelines<small>Public or client de-identified data</small></li></ul></div>
       <div class="card cred c-4 live"><h3>Clinical requirements &amp; docs</h3><ul>
         <li>Radiology workflow into product requirements</li>
         <li>Intended use and clinical claims, in plain words</li>
@@ -1088,14 +1087,14 @@ dialog.study::backdrop{background:rgba(7,11,15,.62)}
 </dialog>
 <dialog class="study" id="study-ment" aria-labelledby="study-ment-t">
   <div class="sheet">
-    <div class="rhead"><p>Report · Case study<br>2024 · health technology</p><button type="button" class="dlg-x" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="rhead"><p>Report · Case study<br>2024 · proposal</p><button type="button" class="dlg-x" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <h2 id="study-ment-t">Mentisync</h2>
       <h3>PROBLEM:</h3>
       <p class="rb">Residents needed a structured way to find local and international mentors.</p>
       <h3>WHAT I DID:</h3>
-      <p class="rb">I built an AI-enabled mentorship platform in React and JavaScript.</p>
+      <p class="rb">I proposed Mentisync, a concept for AI-assisted matching of radiology residents with local and international mentors.</p>
       <h3>RESULT:</h3>
-      <p class="rb">First Prize at the AKU PGME Annual Conference 2024 (“Use of AI in PGME”).</p>
+      <p class="rb">First Prize at the AKU PGME Annual Conference 2024 (“Use of AI in PGME”), awarded to the proposal. It has not been built.</p>
     <p class="sig">Reported by S. M. Hasan · Radiology</p>
   </div>
 </dialog>
