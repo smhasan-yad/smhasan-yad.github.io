@@ -641,3 +641,14 @@ section.block{padding-top:clamp(80px, calc(6vw + 20px), 150px)}
 @container (min-width:300px){ .t-now .steps{display:grid} }
 @container (min-width:600px){ .t-now .steps{grid-template-columns:repeat(3,1fr);gap:18px} }
 @media (max-width:400px){ .t-pubs .tag,.t-now .tag{letter-spacing:.07em} } /* half-width tiles on the smallest phones */
+
+/* hero role line carries content (role, Chief Resident): readable size and contrast */
+.t-intro .role{color:var(--ink-2);font-size:max(11px,var(--fs-label))}
+
+/* five projects: the lead study spans the row, the other four sit 2x2 (wide screens only) */
+@media (min-width:1100px){
+  .work .w-ich{grid-column:1 / -1;padding-right:calc(clamp(260px,32%,400px) + 40px)}
+  .work .w-ich > .plate{width:clamp(260px,32%,400px)}
+  .work .w-ich > .txt{max-width:68ch}
+  .work .w-ich .plate canvas{max-width:300px}
+}

@@ -101,7 +101,7 @@
 
   /* ---------- side pane: ruler, odometer, travelling section titles (wide screens) ---------- */
   var SECTIONS = [['main', 'Overview'], ['about', 'About'], ['work', 'Work'], ['experience', 'Experience'],
-    ['publications', 'Publications'], ['credentials', 'Credentials'], ['contact', 'Contact']]
+    ['publications', 'Publications'], ['credentials', 'Credentials'], ['services', 'Work with me'], ['contact', 'Contact']]
     .map(function (p) { return { el: document.getElementById(p[0]), label: p[1] }; })
     .filter(function (s) { return s.el; });
 

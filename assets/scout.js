@@ -325,9 +325,9 @@
   });
 
   on('.t-stat', 'pointerenter', function () { say('30% to 96% compliance, first audit to re-audit.', { face: '96', prop: 'lens', ms: 3200 }); });
-  on('.t-pubs', 'pointerenter', function () { say('Five published. Two more submitted and presented.', { face: '5', prop: 'clip', ms: 3200 }); });
+  on('.t-pubs', 'pointerenter', function () { say('Five published. Three more submitted and presented.', { face: '5', prop: 'clip', ms: 3200 }); });
   on('.who img', 'pointerenter', function () { say('avatar', { face: 'happy', hop: true }); });
-  on('.t-now', 'pointerenter', function () { say('Current study: haemorrhage on head CT.', { face: 'scan', prop: 'film', ms: 3000 }); });
+  on('.t-now', 'pointerenter', function () { say('Current study: haemorrhage triage on head CT.', { face: 'scan', prop: 'film', ms: 3000 }); });
 
   on('.presets button', 'click', function (b) {
     say(b.textContent.trim() + ' window: W ' + b.getAttribute('data-w') + ', L ' + b.getAttribute('data-l') + '.', { face: 'scan', prop: 'film', ms: 2600, force: true });
@@ -341,8 +341,7 @@
   on('#viewer', 'pointerdown', function () { say('Windowing. Drag up, down, left, right.', { face: 'scan', prop: 'film', ms: 2400, every: 15000 }); });
 
   var PROJ = {
-    'w-ich': ['Head CT: looking for haemorrhage.', 'scan', 'film'],
-    'w-mri': ['Synthetic MRI, or a GAN image? Sorting the search.', 'think', 'lens'],
+    'w-ich': ['Head CT: which bleed to read first.', 'scan', 'film'],
     'w-ti': ['TI-RADS compliance, 30% to 96%.', '96', 'lens'],
     'w-ment': ['Matching residents with mentors.', 'love', 'heart'],
     'w-cem': ['Staging breast cancer with contrast mammography.', 'scan', 'film'],
