@@ -652,3 +652,11 @@ section.block{padding-top:clamp(80px, calc(6vw + 20px), 150px)}
   .work .w-ich > .txt{max-width:68ch}
   .work .w-ich .plate canvas{max-width:300px}
 }
+
+/* side projects on GitHub, under the project cards */
+.gh-head{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:baseline;margin:clamp(36px,5vw,56px) 0 16px}
+.gh-head h3{font-size:var(--fs-h4);font-weight:620;letter-spacing:-.02em}
+.gh-head a,.ghp li a{color:var(--accent-text);font-family:var(--mono);font-size:max(11px,var(--fs-label));letter-spacing:var(--track);text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.ghp li a{margin-right:14px}
+.gh-head a:hover,.ghp li a:hover{text-decoration:underline}
+.ghp li b{font-weight:600}
